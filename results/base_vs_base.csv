@@ -1,0 +1,5 @@
+timestamp,pawn,knight,bishop,rook,queen,score,total_games,win_rate,wins,draws,losses,depth,first_seed,candidate,baseline
+2026-11-16 13:59:50,100,320,330,500,900,10.0,20,0.5,7,6,7,2,1000,base_algorithm.py,base_algorithm.py
+2026-11-16 13:59:59,100,320,330,500,900,10.0,20,0.5,8,4,8,3,1000,base_algorithm.py,base_algorithm.py
+2026-11-16 14:00:45,100,320,330,500,900,10.0,20,0.5,5,10,5,4,1000,base_algorithm.py,base_algorithm.py
+2026-11-16 14:07:31,100,320,330,500,900,10.0,20,0.5,2,16,2,5,1000,base_algorithm.py,base_algorithm.py
